@@ -3,6 +3,8 @@ package net.pnjurassic.world.biome.jurassic;
 
 import net.lepidodendron.ElementsLepidodendronMod;
 import net.lepidodendron.block.*;
+import net.lepidodendron.entity.EntityPrehistoricFloraGermanodactylus;
+import net.lepidodendron.entity.EntityPrehistoricFloraRhamphorhynchus;
 import net.lepidodendron.util.EnumBiomeTypeJurassic;
 import net.lepidodendron.world.biome.ChunkGenSpawner;
 import net.lepidodendron.world.biome.jurassic.BiomeJurassic;
@@ -92,7 +94,10 @@ public class BiomeJurassicSandyIslandHills extends ElementsLepidodendronMod.ModE
 		protected static final WorldGenSingleSpongeSideways SPONGE_SIDEWAYS_GENERATOR = new WorldGenSingleSpongeSideways();
 		protected static final WorldGenSingleCoral CORAL_GENERATOR = new WorldGenSingleCoral();
 		protected static final WorldGenSingleCoralSideways CORAL_SIDEWAYS_GENERATOR = new WorldGenSingleCoralSideways();
-		
+
+		protected static final WorldGenGuano GUANO_GENERATOR = new WorldGenGuano();
+		protected static final WorldGenNestExtra NEST_GENERATOR = new WorldGenNestExtra();
+
 		public WorldGenAbstractTree getRandomTreeFeature(Random rand)
 		{
 			if (rand.nextInt(10) == 0) {
@@ -138,6 +143,34 @@ public class BiomeJurassicSandyIslandHills extends ElementsLepidodendronMod.ModE
 					int l = rand.nextInt(worldIn.getHeight(pos.add(j, 0, k)).getY() + 32);
 					EXPOSED_REEF_GENERATOR.generate(worldIn, rand, pos.add(j, l, k));
 				}
+
+			if (net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.ICE)) {
+				{
+					//int i = rand.nextInt(32);
+
+					for (int j = 0; j < 2; ++j)
+					{
+						int k = rand.nextInt(16) + 8;
+						int l = rand.nextInt(16) + 8;
+						BlockPos blockpos = worldIn.getHeight(pos.add(k, 0, l));
+						GUANO_GENERATOR.generate(worldIn, rand, blockpos, 72);
+					}
+				}
+			}
+
+			if (net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.ICE)) {
+				{
+					int i = rand.nextInt(26) + 14;
+					for (int j = 0; j < i; ++j) {
+						int k = rand.nextInt(16) + 8;
+						int l = rand.nextInt(16) + 8;
+						BlockPos blockpos = worldIn.getHeight(pos.add(k, 0, l));
+						blockpos = ChunkGenSpawner.getTopSolidBlock(blockpos, worldIn).up();
+						NEST_GENERATOR.generate(worldIn, rand, blockpos, 72, new EntityPrehistoricFloraGermanodactylus(worldIn));
+					}
+
+				}
+			}
 
 			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))
 				for (int i = 0; i < 36; ++i)
@@ -261,12 +294,12 @@ public class BiomeJurassicSandyIslandHills extends ElementsLepidodendronMod.ModE
 
 
 			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))
-				for (int i = 0; i < 22; ++i)
+				for (int i = 0; i < 20; ++i)
 				{
 					int j = rand.nextInt(16) + 8;
 					int k = rand.nextInt(16) + 8;
 					int l = ChunkGenSpawner.getTopSolidBlock(pos.add(j, 0, k), worldIn).getY() + 1;
-					STATIC_GENERATOR.generate(BlockBivalveLithiotis.block.getDefaultState(), worldIn, rand, pos.add(j, l, k), 12, 255, 0, 255);
+					STATIC_GENERATOR.generate(BlockBivalveLithiotis.block.getDefaultState(), worldIn, rand, pos.add(j, l, k), 1, 255, 0, 255);
 				}
 
 			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))
