@@ -9,9 +9,9 @@ public class GenLayerJurassicCoral extends GenLayer {
 
 
     public  Biome JURASSIC_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_shore"));
-    public  int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
+    public final int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
     public Biome JURASSIC_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_coral"));
-    public int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
+    public final int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
 
     private final int[] OceanBiomes = new int[] {
             JURASSIC_OCEAN_SHORE_ID,

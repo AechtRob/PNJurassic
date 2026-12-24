@@ -70,6 +70,7 @@ public class BiomeJurassicLake extends ElementsLepidodendronMod.ModElement {
 		//protected static final WorldGenUmaltolepis UMALTOLESPIS_GENERATOR = new WorldGenUmaltolepis();
 		//protected static final WorldGenGrassyHorsetail GRASS_GENERATOR = new WorldGenGrassyHorsetail();
 
+		protected static final WorldGenThrombolite THROMBOLITE_GENERATOR = new WorldGenThrombolite();
 		protected static final WorldGenIsoetes ISOETES_GENERATOR = new WorldGenIsoetes();
 		protected static final WorldGenFern FERN_GENERATOR = new WorldGenFern();
 		public static final PropertyEnum<BlockDoublePlant.EnumPlantType> VARIANT = PropertyEnum.create("variant", BlockDoublePlant.EnumPlantType.class);
@@ -154,6 +155,12 @@ public class BiomeJurassicLake extends ElementsLepidodendronMod.ModElement {
 		@Override
 		public void decorate(World worldIn, Random rand, BlockPos pos)
 		{
+			if (rand.nextInt(5) == 0 && net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), DecorateBiomeEvent.Decorate.EventType.ROCK))
+			{
+				int x = rand.nextInt(16) + 8;
+				int z = rand.nextInt(16) + 8;
+				THROMBOLITE_GENERATOR.generate(worldIn, rand, worldIn.getHeight(pos.add(x, 0, z)));
+			}
 
 			if(net.minecraftforge.event.terraingen.TerrainGen.decorate(worldIn, rand, new net.minecraft.util.math.ChunkPos(pos), net.minecraftforge.event.terraingen.DecorateBiomeEvent.Decorate.EventType.GRASS))
 			for (int i = 0; i < 3; ++i)

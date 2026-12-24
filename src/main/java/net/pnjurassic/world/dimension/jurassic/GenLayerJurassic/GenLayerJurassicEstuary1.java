@@ -9,29 +9,29 @@ public class GenLayerJurassicEstuary1 extends GenLayer
 {
 
     public  Biome JURASSIC_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean"));
-    public  int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
+    public final int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
     public  Biome JURASSIC_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_shore"));
-    public  int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
+    public final int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
 
 
 
     public  Biome JURASSIC_BOULDERS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_boulders"));
-    public  int JURASSIC_BOULDERS_ID =  Biome.getIdForBiome(JURASSIC_BOULDERS);
+    public final int JURASSIC_BOULDERS_ID =  Biome.getIdForBiome(JURASSIC_BOULDERS);
     public  Biome JURASSIC_OUTCROPS_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_outcrops_edge"));
-    public  int JURASSIC_OUTCROPS_EDGE_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS_EDGE);
+    public final int JURASSIC_OUTCROPS_EDGE_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS_EDGE);
     public  Biome JURASSIC_OUTCROPS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_outcrops"));
-    public  int JURASSIC_OUTCROPS_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS);
+    public final int JURASSIC_OUTCROPS_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS);
     public  Biome JURASSIC_REDWOOD_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_coniferous_hills"));
-    public  int JURASSIC_REDWOOD_HILLS_ID =  Biome.getIdForBiome(JURASSIC_REDWOOD_HILLS);
+    public final int JURASSIC_REDWOOD_HILLS_ID =  Biome.getIdForBiome(JURASSIC_REDWOOD_HILLS);
     public  Biome JURASSIC_REDWOOD_MOUNTAINS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_coniferous_mountains"));
-    public  int JURASSIC_REDWOOD_MOUNTAINS_ID =  Biome.getIdForBiome(JURASSIC_REDWOOD_MOUNTAINS);
+    public final int JURASSIC_REDWOOD_MOUNTAINS_ID =  Biome.getIdForBiome(JURASSIC_REDWOOD_MOUNTAINS);
    
     public  Biome JURASSIC_ESTUARY = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_mudflats_estuary_helper"));
-    public  int JURASSIC_ESTUARY_ID =  Biome.getIdForBiome(JURASSIC_ESTUARY);
+    public final int JURASSIC_ESTUARY_ID =  Biome.getIdForBiome(JURASSIC_ESTUARY);
     public Biome JURASSIC_OCEAN_RAFTS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_rafts"));
-    public int JURASSIC_OCEAN_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_RAFTS);
+    public final int JURASSIC_OCEAN_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_RAFTS);
     public Biome JURASSIC_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_coral"));
-    public int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
+    public final int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
 
     public GenLayerJurassicEstuary1(long seed, GenLayer genLayer)
     {

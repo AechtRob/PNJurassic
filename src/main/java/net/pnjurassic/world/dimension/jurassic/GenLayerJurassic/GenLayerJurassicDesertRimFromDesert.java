@@ -9,13 +9,13 @@ public class GenLayerJurassicDesertRimFromDesert extends GenLayer
 {
 
     public Biome DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert"));
-    public int DESERT_ID =  Biome.getIdForBiome(DESERT);
+    public final int DESERT_ID =  Biome.getIdForBiome(DESERT);
     public Biome DESERT_ISLANDS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_island"));
-    public int DESERT_ISLANDS_ID =  Biome.getIdForBiome(DESERT_ISLANDS);
+    public final int DESERT_ISLANDS_ID =  Biome.getIdForBiome(DESERT_ISLANDS);
     public Biome DESERT_TRANSITION_RIM = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim"));
-    public int DESERT_TRANSITION_RIM_ID =  Biome.getIdForBiome(DESERT_TRANSITION_RIM);
+    public final int DESERT_TRANSITION_RIM_ID =  Biome.getIdForBiome(DESERT_TRANSITION_RIM);
     public Biome DESERT_TRANSITION_DESERT_SIDE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim_desert_side"));
-    public int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
+    public final int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
 
     public GenLayerJurassicDesertRimFromDesert(long seed, GenLayer genLayer)
     {

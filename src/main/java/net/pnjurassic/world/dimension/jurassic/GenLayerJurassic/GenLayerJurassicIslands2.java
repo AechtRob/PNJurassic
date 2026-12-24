@@ -8,11 +8,11 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerJurassicIslands2 extends GenLayer {
 
     public Biome JURASSIC_SANDBANKS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy"));
-    public int JURASSIC_SANDBANKS_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS);
+    public final int JURASSIC_SANDBANKS_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS);
     public Biome JURASSIC_SANDBANKS_RAISED = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_forest"));
-    public int JURASSIC_SANDBANKS_RAISED_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS_RAISED);
+    public final int JURASSIC_SANDBANKS_RAISED_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS_RAISED);
     public Biome JURASSIC_SANDBANKS_SOLID = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_hills"));
-    public int JURASSIC_SANDBANKS_SOLID_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS_SOLID);
+    public final int JURASSIC_SANDBANKS_SOLID_ID =  Biome.getIdForBiome(JURASSIC_SANDBANKS_SOLID);
 
 
     private final int[] SandbanksBiomes = new int[] {

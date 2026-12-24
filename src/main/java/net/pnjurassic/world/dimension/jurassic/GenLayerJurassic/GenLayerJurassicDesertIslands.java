@@ -9,9 +9,9 @@ public class GenLayerJurassicDesertIslands extends GenLayer
 {
 
     public Biome DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert"));
-    public int DESERT_ID =  Biome.getIdForBiome(DESERT);
+    public final int DESERT_ID =  Biome.getIdForBiome(DESERT);
     public Biome DESERT_ISLANDS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_island"));
-    public int DESERT_ISLANDS_ID =  Biome.getIdForBiome(DESERT_ISLANDS);
+    public final int DESERT_ISLANDS_ID =  Biome.getIdForBiome(DESERT_ISLANDS);
 
     public GenLayerJurassicDesertIslands(long seed, GenLayer genLayer)
     {

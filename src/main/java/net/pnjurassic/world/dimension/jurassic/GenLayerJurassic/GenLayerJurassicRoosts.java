@@ -10,9 +10,9 @@ import net.pnjurassic.world.biome.jurassic.BiomeJurassicIslandLargeRim;
 public class GenLayerJurassicRoosts extends GenLayer {
 
     public Biome JURASSIC_RIM = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large"));
-    public int JURASSIC_RIM_ID =  Biome.getIdForBiome(JURASSIC_RIM);
+    public final int JURASSIC_RIM_ID =  Biome.getIdForBiome(JURASSIC_RIM);
     public Biome JURASSIC_ROOST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_roost"));
-    public int JURASSIC_CALDERA_ROOST_ID =  Biome.getIdForBiome(JURASSIC_ROOST);
+    public final int JURASSIC_CALDERA_ROOST_ID =  Biome.getIdForBiome(JURASSIC_ROOST);
 
     private final int[] CalderaRoostBiomes = new int[] {
             JURASSIC_RIM_ID,

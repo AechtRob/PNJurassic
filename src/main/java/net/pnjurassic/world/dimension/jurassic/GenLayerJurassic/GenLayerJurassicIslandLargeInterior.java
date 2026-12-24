@@ -9,15 +9,15 @@ public class GenLayerJurassicIslandLargeInterior extends GenLayer
 {
 
     public Biome JURASSIC_ISLANDS_LARGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large"));
-    public int JURASSIC_ISLANDS_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE);
+    public final int JURASSIC_ISLANDS_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE);
     public Biome JURASSIC_ISLANDS_LARGE_ROOST = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_roost"));
-    public int JURASSIC_ISLANDS_LARGE_ROOST_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_ROOST);
+    public final int JURASSIC_ISLANDS_LARGE_ROOST_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_ROOST);
     public Biome JURASSIC_ISLANDS_LARGE_SCRUB = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_scrub"));
-    public int JURASSIC_ISLANDS_LARGE_SCRUB_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_SCRUB);
+    public final int JURASSIC_ISLANDS_LARGE_SCRUB_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_SCRUB);
     public Biome JURASSIC_ISLANDS_LARGE_WET = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_wet"));
-    public int JURASSIC_ISLANDS_LARGE_WET_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_WET);
+    public final int JURASSIC_ISLANDS_LARGE_WET_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_WET);
     public Biome JURASSIC_ISLANDS_LARGE_FIELD = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_field"));
-    public int JURASSIC_ISLANDS_LARGE_FIELD_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_FIELD);
+    public final int JURASSIC_ISLANDS_LARGE_FIELD_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_FIELD);
 
     public GenLayerJurassicIslandLargeInterior(long seed, GenLayer genLayer)
     {

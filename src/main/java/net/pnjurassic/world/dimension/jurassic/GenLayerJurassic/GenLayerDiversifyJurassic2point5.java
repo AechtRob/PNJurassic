@@ -11,11 +11,11 @@ import net.pnjurassic.world.biome.jurassic.BiomeJurassicGinkgoWoodland;
 public class GenLayerDiversifyJurassic2point5 extends GenLayer {
 
     public Biome JURASSIC_GINKGO = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ginkgo_woodland"));
-    public int JURASSIC_GINKGO_ID =  Biome.getIdForBiome(JURASSIC_GINKGO);
+    public final int JURASSIC_GINKGO_ID =  Biome.getIdForBiome(JURASSIC_GINKGO);
     public Biome JURASSIC_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_lakes"));
-    public int JURASSIC_LAKES_ID =  Biome.getIdForBiome(JURASSIC_LAKES);
+    public final int JURASSIC_LAKES_ID =  Biome.getIdForBiome(JURASSIC_LAKES);
     public Biome JURASSIC_GINKGO_PARKLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ginkgo_parkland"));
-    public int JURASSIC_GINKGO_PARKLAND_ID =  Biome.getIdForBiome(JURASSIC_GINKGO_PARKLAND);
+    public final int JURASSIC_GINKGO_PARKLAND_ID =  Biome.getIdForBiome(JURASSIC_GINKGO_PARKLAND);
 
     private final int[] GinkgoBiomes = new int[] {
             JURASSIC_LAKES_ID,

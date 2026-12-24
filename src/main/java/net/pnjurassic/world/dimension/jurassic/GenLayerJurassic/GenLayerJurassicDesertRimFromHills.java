@@ -8,27 +8,27 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerJurassicDesertRimFromHills extends GenLayer
 {
     public Biome JURASSIC_OUTCROPS_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_outcrops_edge"));
-    public int JURASSIC_OUTCROPS_EDGE_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS_EDGE);
+    public final int JURASSIC_OUTCROPS_EDGE_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS_EDGE);
     public Biome JURASSIC_OUTCROPS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_outcrops"));
-    public int JURASSIC_OUTCROPS_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS);
+    public final int JURASSIC_OUTCROPS_ID =  Biome.getIdForBiome(JURASSIC_OUTCROPS);
     public Biome JURASSIC_CONIFEROUS_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_coniferous_hills"));
-    public int JURASSIC_CONIFEROUS_HILLS_ID =  Biome.getIdForBiome(JURASSIC_CONIFEROUS_HILLS);
+    public final int JURASSIC_CONIFEROUS_HILLS_ID =  Biome.getIdForBiome(JURASSIC_CONIFEROUS_HILLS);
     public Biome JURASSIC_CONIFEROUS_MTS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_coniferous_mountains"));
-    public int JURASSIC_CONIFEROUS_MTS_ID =  Biome.getIdForBiome(JURASSIC_CONIFEROUS_MTS);
+    public final int JURASSIC_CONIFEROUS_MTS_ID =  Biome.getIdForBiome(JURASSIC_CONIFEROUS_MTS);
     public Biome JURASSIC_ROUGH_HILLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_rough_hills"));
-    public int JURASSIC_ROUGH_HILLS_ID =  Biome.getIdForBiome(JURASSIC_ROUGH_HILLS);
+    public final int JURASSIC_ROUGH_HILLS_ID =  Biome.getIdForBiome(JURASSIC_ROUGH_HILLS);
     public Biome JURASSIC_BOULDERS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_boulders"));
-    public int JURASSIC_BOULDERS_ID =  Biome.getIdForBiome(JURASSIC_BOULDERS);
+    public final int JURASSIC_BOULDERS_ID =  Biome.getIdForBiome(JURASSIC_BOULDERS);
 
     public Biome DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert"));
-    public int DESERT_ID =  Biome.getIdForBiome(DESERT);
+    public final int DESERT_ID =  Biome.getIdForBiome(DESERT);
     public Biome DESERT_TRANSITION = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim"));
-    public int DESERT_TRANSITION_ID =  Biome.getIdForBiome(DESERT_TRANSITION);
+    public final int DESERT_TRANSITION_ID =  Biome.getIdForBiome(DESERT_TRANSITION);
     public Biome DESERT_TRANSITION_DESERT_SIDE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim_desert_side"));
-    public int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
+    public final int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
 
     public Biome DESERT_TRANSITION_HELPER = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim_helper"));
-    public int DESERT_TRANSITION_HELPER_ID =  Biome.getIdForBiome(DESERT_TRANSITION_HELPER);
+    public final int DESERT_TRANSITION_HELPER_ID =  Biome.getIdForBiome(DESERT_TRANSITION_HELPER);
 
     public GenLayerJurassicDesertRimFromHills(long seed, GenLayer genLayer)
     {

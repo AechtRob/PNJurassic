@@ -9,41 +9,41 @@ public class GenLayerSeperateIslands extends GenLayer
 {
 
     public Biome JURASSIC_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean"));
-    public int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
+    public final int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
     public Biome JURASSIC_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_shore"));
-    public int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
+    public final int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
     public Biome JURASSIC_REEF = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_glass_sponge_reef"));
-    public int JURASSIC_REEF_ID =  Biome.getIdForBiome(JURASSIC_REEF);
+    public final int JURASSIC_REEF_ID =  Biome.getIdForBiome(JURASSIC_REEF);
     public Biome JURASSIC_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_coral"));
-    public int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
+    public final int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
     public Biome JURASSIC_RAFTS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_rafts"));
-    public int JURASSIC_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_RAFTS);
+    public final int JURASSIC_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_RAFTS);
 
     public Biome JURASSIC_ATOLLS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy"));
-    public int JURASSIC_ATOLLS_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS);
+    public final int JURASSIC_ATOLLS_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS);
     public Biome JURASSIC_ATOLLS2 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_forest"));
-    public int JURASSIC_ATOLLS2_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS2);
+    public final int JURASSIC_ATOLLS2_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS2);
     public Biome JURASSIC_ISLANDS_SANDY_WHITE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_white"));
-    public int JURASSIC_ISLANDS_SANDY_WHITE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_SANDY_WHITE);
+    public final int JURASSIC_ISLANDS_SANDY_WHITE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_SANDY_WHITE);
     public Biome JURASSIC_ISLANDS_SANDY_WHITE_EDGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_white_edge"));
-    public int JURASSIC_ISLANDS_SANDY_WHITE_EDGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_SANDY_WHITE_EDGE);
+    public final int JURASSIC_ISLANDS_SANDY_WHITE_EDGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_SANDY_WHITE_EDGE);
     public Biome JURASSIC_ISLANDS_FORESTED = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_forested"));
-    public int JURASSIC_ISLANDS_FORESTED_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_FORESTED);
+    public final int JURASSIC_ISLANDS_FORESTED_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_FORESTED);
     public Biome JURASSIC_ATOLLS3 = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_hills"));
-    public int JURASSIC_ATOLLS3_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS3);
+    public final int JURASSIC_ATOLLS3_ID =  Biome.getIdForBiome(JURASSIC_ATOLLS3);
     public Biome JURASSIC_ISLANDS_LARGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large"));
-    public int JURASSIC_ISLANDS_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE);
+    public final int JURASSIC_ISLANDS_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE);
     public Biome JURASSIC_ISLANDS_LARGE_RIM = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_rim"));
-    public int JURASSIC_ISLANDS_LARGE_RIM_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_RIM);
+    public final int JURASSIC_ISLANDS_LARGE_RIM_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_RIM);
     public Biome JURASSIC_ISLANDS_LARGE_SCRUB = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_scrub"));
-    public int JURASSIC_ISLANDS_LARGE_SCRUB_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_SCRUB);
+    public final int JURASSIC_ISLANDS_LARGE_SCRUB_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_SCRUB);
     public Biome JURASSIC_ISLANDS_LARGE_WET = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_wet"));
-    public int JURASSIC_ISLANDS_LARGE_WET_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_WET);
+    public final int JURASSIC_ISLANDS_LARGE_WET_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_WET);
     public Biome JURASSIC_ISLANDS_LARGE_FIELD = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large_field"));
-    public int JURASSIC_ISLANDS_LARGE_FIELD_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_FIELD);
+    public final int JURASSIC_ISLANDS_LARGE_FIELD_ID =  Biome.getIdForBiome(JURASSIC_ISLANDS_LARGE_FIELD);
 
     public Biome JURASSIC_BEACH = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_beach"));
-    public int JURASSIC_BEACH_ID =  Biome.getIdForBiome(JURASSIC_BEACH);
+    public final int JURASSIC_BEACH_ID =  Biome.getIdForBiome(JURASSIC_BEACH);
 
     public GenLayerSeperateIslands(long seed, GenLayer genLayer)
     {

@@ -8,19 +8,19 @@ import net.minecraft.world.gen.layer.IntCache;
 public class GenLayerJurassicIslandsLarge extends GenLayer {
 
     public Biome JURASSIC_ISLAND = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy"));
-    public int JURASSIC_ISLAND_ID =  Biome.getIdForBiome(JURASSIC_ISLAND);
+    public final int JURASSIC_ISLAND_ID =  Biome.getIdForBiome(JURASSIC_ISLAND);
     public Biome JURASSIC_ISLAND_WHITE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_sandy_white"));
-    public int JURASSIC_ISLAND_WHITE_ID =  Biome.getIdForBiome(JURASSIC_ISLAND_WHITE);
+    public final int JURASSIC_ISLAND_WHITE_ID =  Biome.getIdForBiome(JURASSIC_ISLAND_WHITE);
     public Biome JURASSIC_ISLAND_LARGE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_island_large"));
-    public int JURASSIC_ISLAND_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLAND_LARGE);
+    public final int JURASSIC_ISLAND_LARGE_ID =  Biome.getIdForBiome(JURASSIC_ISLAND_LARGE);
     public Biome JURASSIC_OCEAN_SHORE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_shore"));
-    public int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
+    public final int JURASSIC_OCEAN_SHORE_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_SHORE);
     public Biome JURASSIC_OCEAN = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean"));
-    public  int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
+    public final int JURASSIC_OCEAN_ID =  Biome.getIdForBiome(JURASSIC_OCEAN);
     public Biome JURASSIC_OCEAN_RAFTS = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_rafts"));
-    public int JURASSIC_OCEAN_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_RAFTS);
+    public final int JURASSIC_OCEAN_RAFTS_ID =  Biome.getIdForBiome(JURASSIC_OCEAN_RAFTS);
     public Biome JURASSIC_CORAL = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ocean_coral"));
-    public int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
+    public final int JURASSIC_CORAL_ID =  Biome.getIdForBiome(JURASSIC_CORAL);
 
     private final int[] OceanBiomes = new int[] {
         JURASSIC_OCEAN_SHORE_ID,

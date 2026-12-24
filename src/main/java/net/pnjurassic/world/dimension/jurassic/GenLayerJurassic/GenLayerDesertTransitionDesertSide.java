@@ -9,9 +9,9 @@ public class GenLayerDesertTransitionDesertSide extends GenLayer
 {
 
     public Biome DESERT = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert"));
-    public int DESERT_ID =  Biome.getIdForBiome(DESERT);
+    public final int DESERT_ID =  Biome.getIdForBiome(DESERT);
     public Biome DESERT_TRANSITION_DESERT_SIDE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_desert_rim_desert_side"));
-    public int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
+    public final int DESERT_TRANSITION_DESERT_SIDE_ID =  Biome.getIdForBiome(DESERT_TRANSITION_DESERT_SIDE);
 
     public GenLayerDesertTransitionDesertSide(long seed, GenLayer genLayer)
     {

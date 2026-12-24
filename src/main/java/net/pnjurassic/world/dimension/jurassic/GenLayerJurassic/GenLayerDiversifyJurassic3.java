@@ -11,14 +11,14 @@ import net.pnjurassic.world.biome.jurassic.BiomeJurassicGinkgoWoodland;
 public class GenLayerDiversifyJurassic3 extends GenLayer {
 
     public Biome JURASSIC_GARRIGUE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_garrigue"));
-    public int JURASSIC_GARRIGUE_ID =  Biome.getIdForBiome(JURASSIC_GARRIGUE);
+    public final int JURASSIC_GARRIGUE_ID =  Biome.getIdForBiome(JURASSIC_GARRIGUE);
     public Biome JURASSIC_COPSE = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_garrigue_copse"));
-    public int JURASSIC_COPSE_ID =  Biome.getIdForBiome(JURASSIC_COPSE);
+    public final int JURASSIC_COPSE_ID =  Biome.getIdForBiome(JURASSIC_COPSE);
 
     public Biome JURASSIC_GINKGO = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_ginkgo_woodland"));
-    public int JURASSIC_GINKGO_ID =  Biome.getIdForBiome(JURASSIC_GINKGO);
+    public final int JURASSIC_GINKGO_ID =  Biome.getIdForBiome(JURASSIC_GINKGO);
     public Biome JURASSIC_LAKES = Biome.REGISTRY.getObject(new ResourceLocation("lepidodendron:jurassic_lakes"));
-    public int JURASSIC_LAKES_ID =  Biome.getIdForBiome(JURASSIC_LAKES);
+    public final int JURASSIC_LAKES_ID =  Biome.getIdForBiome(JURASSIC_LAKES);
 
     private final int[] GarrigueBiomes = new int[] {
         JURASSIC_COPSE_ID,
