@@ -699,6 +699,7 @@ public class BiomeJurassicConiferousForest extends ElementsLepidodendronMod.ModE
 
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

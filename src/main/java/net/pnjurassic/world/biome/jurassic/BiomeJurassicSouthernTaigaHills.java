@@ -521,6 +521,7 @@ public class BiomeJurassicSouthernTaigaHills extends ElementsLepidodendronMod.Mo
 				}
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override

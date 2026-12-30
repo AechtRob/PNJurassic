@@ -509,6 +509,7 @@ public class BiomeJurassicSouthernTaiga extends ElementsLepidodendronMod.ModElem
 				}
 
 			super.decorate(worldIn, rand, pos);
+			WorldGenFungiSimple.generateInForest(worldIn, rand, pos, this);
 		}
 
 		@Override
